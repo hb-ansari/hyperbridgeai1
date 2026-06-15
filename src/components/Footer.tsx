@@ -1,6 +1,6 @@
 "use client";
 
-import { Linkedin, Twitter, Github, Heart } from "lucide-react";
+import { Linkedin, Twitter, Github } from "lucide-react";
 
 export default function Footer() {
   const currentYear = 2026;
@@ -20,7 +20,7 @@ export default function Footer() {
         {/* Branding Column */}
         <div className="flex flex-col items-center md:items-start space-y-3">
           <a href="#" className="text-2xl font-bold tracking-tight text-white">
-            Hypergen<span className="text-glow-mint">.ai</span>
+            Hyperbridge<span className="text-glow-mint">.ai</span>
           </a>
           <p className="text-xs text-white/50 text-center md:text-left max-w-xs leading-relaxed">
             Building autonomous workflow systems and intelligent caller operations for next-generation agencies.
@@ -72,9 +72,7 @@ export default function Footer() {
             </a>
           </div>
           <div className="text-[11px] text-white/40 flex items-center space-x-1">
-            <span>&copy; {currentYear} Hypergen.ai. All rights reserved. Built with</span>
-            <Heart size={10} className="text-red-500 fill-red-500 animate-pulse" />
-            <span>in 2026.</span>
+            <span>&copy; {currentYear} Hyperbridge.ai. All rights reserved.</span>
           </div>
         </div>
 

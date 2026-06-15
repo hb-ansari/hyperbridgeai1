@@ -51,7 +51,7 @@ export default function Navbar() {
         {/* Logo */}
         <a href="#" className="flex items-center space-x-2">
           <span className="text-2xl font-bold tracking-tight text-white font-sans">
-            Hypergen<span className="text-glow-mint">.ai</span>
+            Hyperbridge<span className="text-glow-mint">.ai</span>
           </span>
         </a>
 

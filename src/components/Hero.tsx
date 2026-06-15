@@ -53,7 +53,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-white/70 text-lg leading-relaxed mb-8 max-w-xl"
           >
-            Hypergen.ai provides AI-powered business solutions, intelligent workflows, custom chatbots, and autonomous calling agents to scale your operations.
+            Hyperbridge.ai provides AI-powered business solutions, intelligent workflows, custom chatbots, and autonomous calling agents to scale your operations.
           </motion.p>
 
           <motion.div
@@ -100,7 +100,7 @@ export default function Hero() {
                 <span className="w-3 h-3 rounded-full bg-green-500/80"></span>
               </div>
               <div className="text-white/40 text-xs font-mono font-medium tracking-wider">
-                HYPERGEN.SYSTEMS // PLATFORM_v2.6
+                HYPERBRIDGE.SYSTEMS // PLATFORM_v2.6
               </div>
               <div className="flex items-center space-x-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-glow-mint animate-ping"></span>

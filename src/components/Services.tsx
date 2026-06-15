@@ -214,7 +214,7 @@ export default function Services() {
 
               <div className="flex items-center space-x-2 bg-gradient-to-r from-primary-dark to-primary-dark/90 px-3 py-2 rounded-lg border border-white/5 text-white">
                 <Zap size={14} className="text-glow-mint" />
-                <span className="text-[10px] font-bold font-mono">Hypergen API</span>
+                <span className="text-[10px] font-bold font-mono">Hyperbridge API</span>
               </div>
 
               <div className="flex-1 flex items-center justify-center px-2">
