@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-dark: #061417;
+  --color-glow-mint: #34D399;
+  --color-glow-emerald: #10B981;
+  --color-bg-light: #F9FAFB;
+  --color-bg-alabaster: #F3F4F6;
+  --color-bg-sage: #E1E7E5;
+  --color-text-charcoal: #1F2937;
+  --color-text-slate: #0F172A;
+  --color-text-white: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F9FAFB;
+  color: #1F2937;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #061417;
+}
+::-webkit-scrollbar-thumb {
+  background: #10B981;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #34D399;
+}
+
+/* Aurora background patterns */
+.aurora-container {
+  position: relative;
+  background-color: #061417;
+  overflow: hidden;
+}
+
+.aurora-glow-1 {
+  position: absolute;
+  top: 10%;
+  left: 20%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(52, 211, 153, 0.25) 0%, rgba(16, 185, 129, 0.08) 50%, rgba(6, 20, 23, 0) 70%);
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: 1;
+  animation: aurora-float-1 25s ease-in-out infinite alternate;
+}
+
+.aurora-glow-2 {
+  position: absolute;
+  top: 30%;
+  left: 55%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.2) 0%, rgba(52, 211, 153, 0.08) 55%, rgba(6, 20, 23, 0) 75%);
+  filter: blur(100px);
+  pointer-events: none;
+  z-index: 1;
+  animation: aurora-float-2 30s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes aurora-float-1 {
+  0% {
+    transform: translate(-30%, -20%) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate(-10%, -10%) scale(1.2) rotate(180deg);
+  }
+  100% {
+    transform: translate(-30%, -30%) scale(0.9) rotate(360deg);
+  }
+}
+
+@keyframes aurora-float-2 {
+  0% {
+    transform: translate(10%, 10%) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translate(-10%, -20%) scale(1.15) rotate(-180deg);
+  }
+  100% {
+    transform: translate(20%, -10%) scale(0.85) rotate(-360deg);
+  }
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(52, 211, 153, 0.2);
+  box-shadow: 0 10px 30px -10px rgba(16, 185, 129, 0.15);
+}
+
